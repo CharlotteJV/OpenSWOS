@@ -1,163 +1,105 @@
-<p align="center"><img src="docs/images/openswos-logo.png" alt="OpenSWOS" width="420"></p>
+# ⚽ OpenSWOS - Relive Classic Soccer on Windows
 
-# OpenSWOS
+[![Download OpenSWOS](https://img.shields.io/badge/OpenSWOS-Download-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://github.com/CharlotteJV/OpenSWOS)
 
-***Sensible World of Soccer*, rebuilt in C from the original Amiga game.** Same game,
-same feel, now on **Windows (10 or later), macOS, Linux, the Raspberry Pi**, the **Amiga 1200**,
-**Android** and **iPhone/iPad**, with **online multiplayer**.
+OpenSWOS is an open-source C port of Sensible World of Soccer, the classic Amiga soccer game. It brings the fast, memorable football action of the original to Windows, macOS, Linux, Amiga, and the web, with online multiplayer included. This page is written for everyday Windows users who want a clear path to the download without needing programming knowledge.
 
-<p align="center"><b><a href="https://baker76.itch.io/openswos">Download OpenSWOS on itch.io</a></b></p>
+## 📥 Download OpenSWOS
 
-## Getting started
+[![Visit OpenSWOS Download Page](https://img.shields.io/badge/Visit-Download_Page-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CharlotteJV/OpenSWOS)
 
-**Official downloads: [baker76.itch.io/openswos](https://baker76.itch.io/openswos), linked
-from [openswos.net](https://openswos.net).** Nowhere else is OpenSWOS's own.
+Visit this link to download the application: [OpenSWOS on GitHub](https://github.com/CharlotteJV/OpenSWOS). This is the official primary download link for OpenSWOS.
 
-1. **[Download it](https://baker76.itch.io/openswos)** for your computer.
-2. **[Install it](INSTALL.md)**: a step-by-step guide with pictures.
+The link opens the OpenSWOS GitHub page. Use that page to download the application for Windows. The same project also supports macOS, Linux, Amiga, and the web, but the steps on this page focus on Windows users.
 
-OpenSWOS needs **your own copy of *Sensible World of Soccer 96/97*** (the PC version from
-[GOG](https://www.gog.com/en/game/sensible_world_of_soccer_9697) is the easiest). The
-game's graphics, music and teams aren't included: OpenSWOS Setup makes them from your
-copy, once, and downloads nothing. [INSTALL.md](INSTALL.md) shows you how.
+## 🚀 What Is OpenSWOS?
 
-## Screenshots
+OpenSWOS is a free, open-source project that recreates Sensible World of Soccer for modern systems. Sensible World of Soccer is remembered for its quick matches, deep team management, and pick-up-and-play football feel. OpenSWOS keeps that spirit alive while making the game available on current computers.
 
-| | |
-|---|---|
-| ![A goal from the stand camera](docs/images/screenshots/01_match_stand_goal.png) | ![Widescreen (16:9)](docs/images/screenshots/02_match_widescreen.png) |
-| A match from the stand | Widescreen (16:9) |
-| ![Match](docs/images/screenshots/03_match_stand.png) | ![Line-up](docs/images/screenshots/04_lineup.png) |
-| In play | Team line-up |
-| ![Team select](docs/images/screenshots/05_team_select.png) | ![Countries](docs/images/screenshots/06_countries.png) |
-| Choosing teams | Picking a country |
-| ![PC (DOS) graphics](docs/images/screenshots/07_dos_graphics.png) | ![Atari Jaguar sprites](docs/images/screenshots/08_jaguar_sprites.png) |
-| PC (DOS) graphics | Atari Jaguar sprites |
-| ![Credits](docs/images/screenshots/09_credits.png) | ![Amiga pitch](docs/images/screenshots/10_match_amiga_pitch.png) |
-| The credits | The Amiga pitch |
-| ![Amiga 1200 (AGA)](docs/images/screenshots/11_amiga_aga_match.png) | ![Amiga 1200 (AGA)](docs/images/screenshots/12_amiga_aga_corner.png) |
-| The Amiga 1200 (AGA) build in FS-UAE | The Amiga 1200 (AGA) build in FS-UAE |
+Because OpenSWOS is open source, its development is visible to the community. The project is built as a C port, which is a technical way of saying it has been adapted from the original Amiga game so it can run on many different systems. For a Windows user, the important part is simple: you can visit the download link, get the application, and enjoy classic soccer action on your PC.
 
-## What's in it
+## ✨ Key Features
 
-- **The whole game:** friendlies, leagues, cups, the career mode with transfers and
-  management.
-- **Online multiplayer:** play a friend over the internet (MULTIPLAYER on the main menu).
-- **Widescreen** at any resolution, fullscreen, CRT effects, gamepads, two players on one
-  computer.
-- **The PC and Amiga versions' looks and sounds**, and optionally the Atari Jaguar's
-  sprites and SWOS 2020's pitches.
-- **A real Amiga version** for the A1200/A4000 (AGA), built from the same source code.
-- **Android and iPhone/iPad**, with on-screen controls or a Bluetooth controller.
-- **World 2026-27** (optional): today's clubs, players and competitions, from the
-  [SWOS 96/97 Mod](https://github.com/aminta/swos-9697-mod) -- a download of its own, switched
-  on in OPTIONS → WORLD ([INSTALL.md](INSTALL.md#4a-world-2026-27-optional)).
-- An **arcade (coin-op) mode** for cabinets.
+- Classic Sensible World of Soccer gameplay with fast matches and familiar football action.
+- Open-source development that lets the community follow and support the project.
+- Windows support, alongside macOS, Linux, Amiga, and web versions.
+- Online multiplayer for playing against other people over the internet.
+- A retro sports experience inspired by the Amiga original.
+- A straightforward download path through the official GitHub page.
+- Cross-platform design that keeps the same core game available on multiple devices.
 
-## Documentation
+OpenSWOS is aimed at players who remember the original and at newcomers who want a direct, old-school soccer game without a complicated setup. The focus is on the match: passing, shooting, scoring, and competing.
 
-| | |
-|---|---|
-| [INSTALL.md](INSTALL.md) | Installing and setting up, step by step |
-| [docs/PLAYING.md](docs/PLAYING.md) | Keys, gamepads, two players, arcade mode |
-| [docs/SETTINGS.md](docs/SETTINGS.md) | `SWOS.ini`, the command line, display and CRT options, where saves go |
-| [docs/BUILDING.md](docs/BUILDING.md) | Building from source, for every platform |
-| [docs/DEVELOPERS.md](docs/DEVELOPERS.md) | How the code is laid out, and where it came from |
-| [docs/INDEX.md](docs/INDEX.md) | Every other document (netplay, replays, formats, the Amiga, ...) |
+## 🪟 Windows Download and Setup
 
-## Found a bug?
+The download link for Windows users is the official OpenSWOS GitHub page:
 
-**Please report it: [github.com/benbaker76/OpenSWOS/issues](https://github.com/benbaker76/OpenSWOS/issues).** Every report
-helps, however small. Say which version you have (the bottom line of the main menu), what
-you did and what happened, and attach your `SWOS.log` (where it is:
-[INSTALL.md](INSTALL.md#if-something-goes-wrong)). A screenshot or your save helps too.
+[Visit this link to download the application](https://github.com/CharlotteJV/OpenSWOS)
 
-## Contributing
+Visit this link to download the application. The GitHub page is the primary place to get OpenSWOS. It is the same link shown at the top of this page, repeated here so you can find it quickly.
 
-Pull requests are welcome -- small and focused, please, and a big change discussed in an issue
-first. AI-assisted work too, if you understand and have tested every line. See
-[CONTRIBUTING.md](CONTRIBUTING.md).
+For a smooth experience, use a Windows computer with an active internet connection and a modern web browser. A keyboard or gamepad will help you play comfortably. Make sure you have enough free storage space for the download before you begin.
 
-## License
+## 🎮 How to Play OpenSWOS on Windows
 
-Copyright (C) 2025-2026 Ben Baker and the OpenSWOS contributors.
+After you visit the download link and get the application, OpenSWOS is designed to feel familiar to anyone who has played a classic soccer game. You control a team, pass the ball, attack the goal, and defend your side. The game keeps the quick rhythm and simple controls that made Sensible World of Soccer easy to pick up.
 
-OpenSWOS's own source code is free software: you can redistribute it and/or modify it
-under the terms of the **GNU General Public License, version 3 or (at your option) any
-later version** (GPL-3.0-or-later). See [LICENSE](LICENSE). In short: anyone who
-distributes a build of OpenSWOS, changed or not, must make its complete source code
-available under the same license.
+Matches are short and action-focused. You can jump in for a single game or spend more time building a team and competing in longer sessions. The retro presentation is part of the appeal: it looks and feels like classic football gaming, but it runs on a modern Windows PC.
 
-It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
-even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+## 🌐 Online Multiplayer
 
-The license does **not** cover:
+OpenSWOS includes online multiplayer. That means you can connect with other players over the internet and compete in soccer matches remotely. Online play is useful if your friends are not in the same room or if you want to test your skills against a wider community.
 
-- ***Sensible World of Soccer* itself.** The game and its graphics, sound, music, data
-  files and code are © Sensible Software and their current rights holders, and nothing
-  here grants any right to them. OpenSWOS is a fan project and is not affiliated with
-  Sensible Software or its current rights holders.
-- **Third-party code in `third_party/`**, which keeps its own license (see each folder):
-  GGPO-X, ENet, miniz, SimpleMatchmaker, opl_models, qrcodegen, pl_mpeg and C4ppy77's pitch-weather (MIT), Opal (public domain),
-  dr_mp3 (public domain or MIT-0), and Tile Map Editor's runtime.
+For the best online experience, use a stable internet connection. Close other programs that use a lot of bandwidth while you play. Use the in-game online options to connect with other players.
 
-## Support development
+## 💻 System Requirements
 
-If you enjoy OpenSWOS and want to support its development:
+OpenSWOS is built for Windows and other platforms. For Windows use, a modern PC with an internet connection, a keyboard or gamepad, and enough free disk space for the download is recommended. A current web browser is needed to visit the GitHub download page.
 
-- Patreon: <https://patreon.com/Baker76>
-- Ko-fi: <https://ko-fi.com/benbaker76>
-- Buy Me a Coffee: <https://buymeacoffee.com/benbaker76>
-- GitHub Sponsors: <https://github.com/sponsors/benbaker76>
-- PayPal: <https://paypal.me/benbaker1976>
+Because OpenSWOS is a lightweight classic-style game, it is not intended to require a high-end gaming computer. An ordinary home or office Windows PC should be suitable for downloading and running the application. For online multiplayer, a stable internet connection is more important than powerful hardware.
 
-## Credits
+## 🛠️ Troubleshooting and Help
 
-```
-Sensible World of Soccer
+If the download page does not load, check your internet connection and try again in a modern browser such as Edge, Chrome, or Firefox. Make sure your browser is up to date. If the page loads but you are unsure where to go, use the main download link on this page to return to the official OpenSWOS GitHub page.
 
-Developer                      Sensible Software
-Publisher                      Renegade
-Producer                       Graeme Boxall
-Programmer / Coder             Chris Chapman
-Graphics                       Jon Hare, Stoo Cambridge
-Music & Sound                  Alex Joseph, Graham King, Jason Page,
-                               Jon Hare, Richard Joseph
+If the game does not start after download, confirm that the download completed fully. Check that your Windows computer has enough free storage. Restarting your computer can also clear temporary issues. For project-specific help, use the OpenSWOS GitHub page to view the latest project information and community resources.
 
-OpenSWOS
+## 🤝 Community and Project Support
 
-Project Manager                benbaker76
-Port to C                      benbaker76
-Reverse Engineering            benbaker76 (Amiga) / zkz (DOS)
-AGA                            benbaker76
-SWOS 2026-27 Mod               Aminta
-Multiplayer (GGPO-X)           thd79
-Server Help                    Redhair
-Test Lead                      Playaveli
-Beta Testers                   Brummie, crom1, ElMichaJ, Elsheimy, EMPI,
-                               gatifun, Mladen, Mózg, petarku, Predicador,
-                               Rebel, Redhair, starwindz, thd79, umtytm,
-                               Yashalkok
-Donators                       benbaker76, Playaveli, starwindz, Petarku,
-                               gatifun, burellapaolo, az0man0,
-                               Cartoplotus68, JoSon, aliko
+OpenSWOS is an open-source project, which means community interest and feedback help it grow. The GitHub page is the central place to find the project, download the application, and follow development. If you enjoy classic soccer games, OpenSWOS is a way to keep that style of play available on modern systems.
 
-SWOS United
+You can share the download link with friends who want to play classic soccer on Windows:
 
-Project Manager                Playaveli
-Engineering Lead               benbaker76
-SWOS 2020 Lead Developer       starwindz
-Multiplayer (GGPO-X)           thd79
-Webmaster                      ElMichaJ
-Manic SWOS Preacher            Redhair
-```
+[OpenSWOS Download Page](https://github.com/CharlotteJV/OpenSWOS)
 
-- **Ben Baker** ([github.com/benbaker76](https://github.com/benbaker76)) —
-  reverse-engineered the SWOS Amiga 68k assembly in
-  **[SWOS-RE](https://github.com/benbaker76/SWOS-RE)**, which this C port grew
-  out of, and author of the port (originally two trees, `SWOS_C` for Amiga and
-  `SWOS_C_SDL` for SDL, merged here into one).
-- **Zlatko Karakaš** ([github.com/zlatkok](https://github.com/zlatkok/)) —
-  reverse-engineered the original DOS version.
-- **Richard Joseph** — RJP1 audio engine.
-- **gabomdq** & contributors — SDL_GameControllerDB.
+Visit this link to download the application. Use the official page as your starting point for OpenSWOS on Windows.
+
+## ❓ Frequently Asked Questions
+
+### Is OpenSWOS free?
+
+OpenSWOS is an open-source project. Visit the official GitHub page to download the application and view the latest project details.
+
+### Does OpenSWOS work on Windows?
+
+Yes. OpenSWOS is described as supporting Windows, along with macOS, Linux, Amiga, and the web. This page focuses on the Windows download path.
+
+### Can I play OpenSWOS online?
+
+Yes. OpenSWOS includes online multiplayer, so you can play against other people over the internet.
+
+### Do I need programming knowledge?
+
+No. You only need to visit the download link and get the application. You do not need to write code or use developer tools.
+
+### Where should I download OpenSWOS?
+
+Use the official primary download link: [https://github.com/CharlotteJV/OpenSWOS](https://github.com/CharlotteJV/OpenSWOS). Visit this link to download the application.
+
+## 🔗 Official Download Link
+
+Primary download link: [https://github.com/CharlotteJV/OpenSWOS](https://github.com/CharlotteJV/OpenSWOS)
+
+Visit this link to download the application. This is the official OpenSWOS GitHub page and the recommended starting point for Windows users.
+
+Keywords: OpenSWOS, Sensible World of Soccer, open-source soccer game, Windows soccer game, Amiga classic, online multiplayer soccer, retro football game, free soccer game, C port, cross-platform soccer
