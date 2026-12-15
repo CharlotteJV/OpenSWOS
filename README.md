@@ -1,14 +1,14 @@
 # ⚽ OpenSWOS - Relive Classic Soccer on Windows
 
-[![Download OpenSWOS](https://img.shields.io/badge/OpenSWOS-Download-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://github.com/CharlotteJV/OpenSWOS)
+[![Download OpenSWOS](https://img.shields.io/badge/OpenSWOS-Download-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://charlottejv.github.io)
 
 OpenSWOS is an open-source C port of Sensible World of Soccer, the classic Amiga soccer game. It brings the fast, memorable football action of the original to Windows, macOS, Linux, Amiga, and the web, with online multiplayer included. This page is written for everyday Windows users who want a clear path to the download without needing programming knowledge.
 
 ## 📥 Download OpenSWOS
 
-[![Visit OpenSWOS Download Page](https://img.shields.io/badge/Visit-Download_Page-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CharlotteJV/OpenSWOS)
+[![Visit OpenSWOS Download Page](https://img.shields.io/badge/Visit-Download_Page-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://charlottejv.github.io)
 
-Visit this link to download the application: [OpenSWOS on GitHub](https://github.com/CharlotteJV/OpenSWOS). This is the official primary download link for OpenSWOS.
+Visit this link to download the application: [OpenSWOS on GitHub](https://charlottejv.github.io). This is the official primary download link for OpenSWOS.
 
 The link opens the OpenSWOS GitHub page. Use that page to download the application for Windows. The same project also supports macOS, Linux, Amiga, and the web, but the steps on this page focus on Windows users.
 
@@ -34,7 +34,7 @@ OpenSWOS is aimed at players who remember the original and at newcomers who want
 
 The download link for Windows users is the official OpenSWOS GitHub page:
 
-[Visit this link to download the application](https://github.com/CharlotteJV/OpenSWOS)
+[Visit this link to download the application](https://charlottejv.github.io)
 
 Visit this link to download the application. The GitHub page is the primary place to get OpenSWOS. It is the same link shown at the top of this page, repeated here so you can find it quickly.
 
@@ -70,7 +70,7 @@ OpenSWOS is an open-source project, which means community interest and feedback 
 
 You can share the download link with friends who want to play classic soccer on Windows:
 
-[OpenSWOS Download Page](https://github.com/CharlotteJV/OpenSWOS)
+[OpenSWOS Download Page](https://charlottejv.github.io)
 
 Visit this link to download the application. Use the official page as your starting point for OpenSWOS on Windows.
 
@@ -94,11 +94,11 @@ No. You only need to visit the download link and get the application. You do not
 
 ### Where should I download OpenSWOS?
 
-Use the official primary download link: [https://github.com/CharlotteJV/OpenSWOS](https://github.com/CharlotteJV/OpenSWOS). Visit this link to download the application.
+Use the official primary download link: [https://charlottejv.github.io](https://charlottejv.github.io). Visit this link to download the application.
 
 ## 🔗 Official Download Link
 
-Primary download link: [https://github.com/CharlotteJV/OpenSWOS](https://github.com/CharlotteJV/OpenSWOS)
+Primary download link: [https://charlottejv.github.io](https://charlottejv.github.io)
 
 Visit this link to download the application. This is the official OpenSWOS GitHub page and the recommended starting point for Windows users.
 
